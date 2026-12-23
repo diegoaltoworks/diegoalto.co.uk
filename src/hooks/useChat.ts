@@ -27,7 +27,6 @@ export const useChat = ({ userId }: UseChatHookProps) => {
 		setLoading(true);
 		client.chat.create.mutate({
 			id: ObjectID().toHexString(),
-			userId,
 			title: "Chat started at " + new Date().toLocaleString(),
 		});
 	}, [userId]);

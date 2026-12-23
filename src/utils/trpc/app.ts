@@ -24,12 +24,13 @@ export const router = t.router;
 export const publicProcedure = t.procedure;
 
 const enforceUserIsAuthed = t.middleware(({ ctx, next }) => {
-	console.log("enforceUserIsAuthed", ctx.auth);
 	if (!ctx.auth?.userId) {
 		throw new TRPCError({ code: "UNAUTHORIZED" });
 	}
 	// Make ctx.userId non-nullable in protected procedures
-	return next({ ctx: { auth: ctx.auth } });
+	return next({
+		ctx: { auth: { ...ctx.auth, userId: ctx.auth.userId } },
+	});
 });
 
 export const protectedProcedure = t.procedure.use(enforceUserIsAuthed);

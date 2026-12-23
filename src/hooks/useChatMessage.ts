@@ -22,7 +22,7 @@ export const useChatMessage = ({ chatId, userId }: UseChatMessageHookProps) => {
 	const [input, setInput] = useState<string>("");
 
 	const messageLoader = trpc.message.load.useQuery(
-		{ userId: userId ?? "", chatId: chatId ?? "" },
+		{ chatId: chatId ?? "" },
 		{ enabled: !!chatId && !!userId },
 	);
 	const messageSender = trpc.message.send.useMutation();
@@ -51,7 +51,6 @@ export const useChatMessage = ({ chatId, userId }: UseChatMessageHookProps) => {
 			// Save the message to MongoDB via Prisma
 			try {
 				messageSender.mutate({
-					userId: userId,
 					text: newMessage.text,
 					sender: newMessage.sender,
 					chatId: chatId,
