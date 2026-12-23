@@ -27,8 +27,9 @@ My personal website, and the playground where I try out new toys. Live at **[die
 
 - **Next.js**, **React** and **TypeScript**, with **MUI**, hosted on **Vercel**
 - **tRPC**, **Prisma** and **MongoDB** in the playground, with sign-in by **Clerk**
-- Chat by [chatter](https://github.com/diegoaltoworks/chatter), my own chat server and client
+- Chat by [chatter](https://github.com/diegoaltoworks/chatter), my own chat server and client, with calls and texts by its plugin [talker](https://github.com/diegoaltoworks/talker)
 - Tested with **Vitest** and **Playwright**
+- Developed with [forger](https://github.com/diegoaltoworks/forger), my agentic software factory
 
 ## Run it
 
@@ -43,4 +44,4 @@ Settings go in `.env`. The required names are in [`next.config.env.js`](next.con
 
 ## Contact
 
-Made by [Diego](https://github.com/diegoaltoworks). Say hello at [diegoalto.works/contact](https://diegoalto.works/contact).
+Say hello at [diegoalto.works/contact](https://diegoalto.works/contact).
