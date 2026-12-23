@@ -1,26 +1,46 @@
-This is the source code for my personal website, which is a [Next.js](https://nextjs.org/) application bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# diegoalto.works
 
-## Getting Started
+My personal website, and the playground where I try out new toys. Live at **[diegoalto.works](https://diegoalto.works)**.
 
-First, run the development server:
+![The home page](screenshots/home.jpg)
+
+## What's on it
+
+- **Home**: a short hello, with photos from my travels.
+- **About**: my GitHub profile, always up to date.
+- **Projects**: my open source work, straight from the GitHub API.
+- **Chat**: talk to my AI bot from any page, or [full screen](https://diegoalto.works/chat).
+- **Command menu**: press `Ctrl K` or `⌘ K` to get anywhere.
+- **Contact**: [send me a message](https://diegoalto.works/contact).
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="screenshots/projects.jpg" width="380" alt="The projects page"><br>Projects</td>
+    <td align="center"><img src="screenshots/command.jpg" width="380" alt="The command menu"><br>Command menu</td>
+    <td align="center"><img src="screenshots/mobile.jpg" width="150" alt="The home page on a phone"><br>On a phone</td>
+  </tr>
+</table>
+
+## How it's built
+
+- **Next.js**, **React** and **TypeScript**, with **MUI**, hosted on **Vercel**
+- **tRPC**, **Prisma** and **MongoDB** in the playground, with sign-in by **Clerk**
+- Chat by [chatter](https://github.com/diegoaltoworks/chatter), my own chat server and client
+- Tested with **Vitest** and **Playwright**
+
+## Run it
 
 ```bash
-npm run dev
+npm install
+npm run dev        # http://localhost:3000
+npm test           # unit and integration tests
+npm run test:e2e   # browser tests
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Settings go in `.env`. The required names are in [`next.config.env.js`](next.config.env.js).
 
-## Learn More
+## Contact
 
-To view the website live, visit [diegoalto.works](https://diegoalto.works/).
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
-
-## Hosted on Vercel
-
-If you can avoid the 💸 cash black holes 🕳️, Vercel really is a lovely way to deploy your Next.js apps, with great DX. Just watch your usage or 🕐 💻 🤑 you'll pay dearly 🤑 🐵!
+Made by [Diego](https://github.com/diegoaltoworks). Say hello at [diegoalto.works/contact](https://diegoalto.works/contact).
