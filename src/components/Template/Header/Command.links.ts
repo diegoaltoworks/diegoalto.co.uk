@@ -2,7 +2,7 @@ export const groups = {
 	Contact: {
 		WhatsApp: { text: "WhatsApp", link: "https://wa.me/447467053623" },
 		Telegram: { text: "Telegram", link: "https://t.me/DiegoAlto" },
-		Call: { text: "Call", link: "tel:+44447467053623" },
+		Call: { text: "Call", link: "tel:+447467053623" },
 	},
 	Chat: {
 		ChatBot: { text: "Chat Bot", link: "/chat" },
